@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="420" viewBox="0 0 300 420">
+  <rect width="300" height="420" fill="#EDF1EA" stroke="#1B1F3B" stroke-width="2"/>
+  <text x="150" y="200" font-family="monospace" font-size="13" fill="#1B1F3B" text-anchor="middle" dominant-baseline="middle" opacity="0.5">Couverture</text>
+  <text x="150" y="220" font-family="monospace" font-size="13" fill="#1B1F3B" text-anchor="middle" dominant-baseline="middle" opacity="0.5">à ajouter</text>
+</svg>

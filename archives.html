@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Archives — L'Ensimien</title>
+  <meta name="description" content="Tous les numéros de L'Ensimien, le journal étudiant de l'ENSIM. À lire et télécharger en PDF.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/logo/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="archives">
+
+<header class="site-header">
+  <a href="index.html" class="site-logo" aria-label="L'Ensimien — retour à l'accueil">L'Ensimien</a>
+  <button class="burger-btn" aria-label="Ouvrir le menu de navigation" aria-expanded="false">☰</button>
+  <nav class="site-nav" aria-label="Navigation principale">
+    <a href="index.html">Accueil</a>
+    <a href="numero-actuel.html">Dernier numéro</a>
+    <a href="archives.html">Archives</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="section">
+
+    <h1 class="section-titre">Archives</h1>
+
+    <p>
+      <span class="compteur-archives">
+        <span id="compteur-numeros">…</span> numéro<span id="compteur-pluriel">s</span> archivé<span id="compteur-pluriel2">s</span>
+      </span>
+    </p>
+
+    <!-- Filtres par année (générés par main.js) -->
+    <div class="filtres-annee"
+         id="filtres-annee"
+         role="group"
+         aria-label="Filtrer les numéros par année">
+      <!-- Rempli par main.js -->
+    </div>
+
+    <!-- Grille des couvertures (remplie par main.js) -->
+    <div class="grille-numeros"
+         id="grille-archives"
+         aria-label="Grille de tous les numéros">
+      <!-- Rempli par main.js -->
+    </div>
+
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>L'Ensimien — Journal étudiant de l'ENSIM, Le Mans</p>
+  <p><a href="contact.html">Nous contacter</a> · <a href="index.html">Accueil</a></p>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

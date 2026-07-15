@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python -c \"import fitz; print\\('PyMuPDF', fitz.version\\)\" 2>&1)",
+      "PowerShell(python -m pip install pymupdf --quiet)",
+      "PowerShell(python _extract_covers.py)",
+      "PowerShell(Get-Command gh -ErrorAction SilentlyContinue)",
+      "PowerShell(python _compress_pdfs.py)",
+      "PowerShell(gh auth status 2>&1)",
+      "PowerShell(gh org list 2>&1)",
+      "PowerShell(gh api user/memberships/orgs --jq '.[].organization.login' 2>&1)",
+      "PowerShell(gh api orgs/journalensimien --jq '.login,.type' 2>&1)",
+      "PowerShell(gh api orgs/journal-ensimien --jq '.login' 2>&1)",
+      "PowerShell(git init)",
+      "PowerShell(git add .)"
+    ]
+  }
+}

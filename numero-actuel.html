@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dernier numéro — L'Ensimien</title>
+  <meta name="description" content="Lire et télécharger le dernier numéro de L'Ensimien, le journal de l'ENSIM.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/logo/logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="numero-actuel" class="page-numero-actuel">
+
+<header class="site-header">
+  <a href="index.html" class="site-logo" aria-label="L'Ensimien — retour à l'accueil">L'Ensimien</a>
+  <button class="burger-btn" aria-label="Ouvrir le menu de navigation" aria-expanded="false">☰</button>
+  <nav class="site-nav" aria-label="Navigation principale">
+    <a href="index.html">Accueil</a>
+    <a href="numero-actuel.html">Dernier numéro</a>
+    <a href="archives.html">Archives</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="section">
+
+    <p class="meta-numero" id="na-meta"></p>
+    <h1 class="section-titre" id="na-titre" style="text-transform: none;">Chargement…</h1>
+
+    <div class="bloc-numero-actuel">
+      <img id="na-couverture"
+           class="couverture-grande"
+           src="assets/couvertures/placeholder.svg"
+           alt=""
+           width="300"
+           height="420">
+      <div class="cote-texte">
+        <p id="na-resume" style="margin-bottom: 1.5rem; font-size: 1.05rem;"></p>
+        <a id="na-dl" href="#" class="btn btn-principal" download>↓ Télécharger le PDF</a>
+        <p style="margin-top: 1rem; font-family: var(--police-utilitaire); font-size: 0.72rem; opacity: 0.6;">
+          Le lecteur intégré ci-dessous nécessite un navigateur récent.<br>
+          Si le PDF ne s'affiche pas, utilisez le bouton de téléchargement.
+        </p>
+      </div>
+    </div>
+
+    <h2 style="font-family: var(--police-display); font-size: 1rem; text-transform: uppercase; margin-bottom: 0.5rem;">
+      Lire en ligne
+    </h2>
+    <iframe id="na-iframe"
+            class="iframe-pdf"
+            src=""
+            title="Lecteur du numéro en cours"
+            allow="fullscreen">
+      <p>
+        Votre navigateur ne prend pas en charge l'affichage PDF intégré.
+        <a id="na-dl-fallback" href="#">Téléchargez le PDF ici.</a>
+      </p>
+    </iframe>
+
+    <p style="margin-top: 2rem;">
+      <a href="archives.html">← Voir tous les numéros</a>
+    </p>
+
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>L'Ensimien — Journal étudiant de l'ENSIM, Le Mans</p>
+  <p><a href="contact.html">Nous contacter</a> · <a href="archives.html">Archives</a></p>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
